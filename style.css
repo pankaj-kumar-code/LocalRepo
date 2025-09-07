@@ -1,0 +1,10 @@
+h1{
+    color: blueviolet;
+    background-color: aqua;
+    border: 2px solid gold;
+}
+p{
+    color: rgb(226, 43, 67);
+    background-color: rgb(85, 255, 0);
+    border: 2px solid gold;
+}
